@@ -1,6 +1,6 @@
-# ![Java](https://img.shields.io/badge/Java-Core-orange) Image Steganography
+# Image Steganography
 
-[![License](https://img.shields.io/badge/License-MIT-blue)](https://opensource.org/licenses/MIT)
+
 
 ## Project Overview
 This **Image Steganography** project hides secret messages or text inside images using **Core Java**. It ensures **data confidentiality** and protects sensitive information by embedding it within image pixels, making it invisible to the naked eye.
